@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b2d">
+  <title>سامانه جامع جنت‌الرضا</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Tahoma, sans-serif;
+      background: #f5f3eb;
+      color: #183b2d;
+    }
+    header {
+      background: #123b2d;
+      color: #e8cf83;
+      text-align: center;
+      padding: 35px 15px;
+      border-bottom: 4px solid #c5a34d;
+    }
+    header h1 { margin: 0 0 12px; font-size: 30px; }
+    header p { margin: 0; font-size: 13px; }
+    main {
+      max-width: 650px;
+      margin: 25px auto;
+      padding: 15px;
+    }
+    .welcome {
+      text-align: center;
+      padding: 22px 10px;
+    }
+    .welcome h2 { color: #94732c; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .item {
+      background: white;
+      border: 1px solid #e1d4ae;
+      border-radius: 14px;
+      padding: 22px 10px;
+      text-align: center;
+      box-shadow: 0 3px 10px #0000000c;
+    }
+    .item span {
+      display: block;
+      font-size: 27px;
+      margin-bottom: 10px;
+    }
+    .item strong { font-size: 14px; }
+    .login {
+      display: block;
+      margin: 25px auto;
+      width: 100%;
+      background: #174b37;
+      color: #f3d889;
+      border: 2px solid #c5a34d;
+      border-radius: 12px;
+      padding: 16px;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      background: #123b2d;
+      color: #e8cf83;
+      padding: 22px;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>جنت‌الرضا</h1>
+    <p>سامانه جامع فرهنگی و تربیتی هیئت</p>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2>به سامانه جنت‌الرضا خوش آمدید</h2>
+      <p>همراهی در مسیر رشد، تربیت و رفاقت</p>
+    </section>
+
+    <section class="grid">
+      <div class="item"><span>👤</span><strong>ثبت‌نام اعضا</strong></div>
+      <div class="item"><span>🔐</span><strong>ورود به حساب</strong></div>
+      <div class="item"><span>🌱</span><strong>حلقه‌های تربیتی</strong></div>
+      <div class="item"><span>📋</span><strong>حضور و غیاب</strong></div>
+      <div class="item"><span>📁</span><strong>پرونده تربیتی</strong></div>
+      <div class="item"><span>📢</span><strong>اخبار و اطلاعیه‌ها</strong></div>
+    </section>
+
+    <button class="login" onclick="alert('بخش ورود به‌زودی راه‌اندازی می‌شود')">
+      ورود به سامانه
+    </button>
+  </main>
+
+  <footer>
+    مجموعه فرهنگی تربیتی جنت‌الرضا
+    <br><br>
+    تمامی حقوق محفوظ است
+  </footer>
+</body>
+</html>
