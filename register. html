@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ثبت‌نام اعضا | جنت‌الرضا</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;padding:20px;
+font-family:Tahoma,sans-serif;
+background:#f4f1e8;color:#173c2e
+}
+.container{
+max-width:500px;margin:20px auto;
+background:white;padding:25px;
+border-radius:18px;
+border:1px solid #d5bd79;
+box-shadow:0 5px 20px #0001
+}
+header{
+text-align:center;background:#143d2e;
+color:#e6cc83;padding:22px;
+border-radius:13px;margin-bottom:25px
+}
+header h1{margin:0 0 10px}
+header p{font-size:12px;margin:0}
+label{display:block;margin:17px 0 8px;font-size:14px}
+input,select{
+width:100%;padding:13px;
+border:1px solid #d8d1bd;
+border-radius:9px;font-size:15px;
+background:#fff
+}
+button{
+width:100%;margin-top:25px;padding:15px;
+background:#174632;color:#f2d88d;
+border:1px solid #c5a34d;
+border-radius:10px;font-size:16px;
+font-weight:bold
+}
+.note{font-size:12px;color:#777;line-height:2}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>جنت‌الرضا</h1>
+<p>فرم عضویت سامانه جامع هیئت</p>
+</header>
+
+<h3>اطلاعات فردی</h3>
+
+<form id="registerForm">
+<label>نام</label>
+<input type="text" name="firstName" required>
+
+<label>نام خانوادگی</label>
+<input type="text" name="lastName" required>
+
+<label>نام پدر</label>
+<input type="text" name="fatherName" required>
+
+<label>نام کاربری</label>
+<input type="text" name="username" required>
+
+<label>رمز عبور</label>
+<input type="password" name="password"
+minlength="10" required>
+
+<label>حلقه تربیتی</label>
+<select name="circle">
+<option value="">انتخاب حلقه</option>
+<option>حلقه اول</option>
+<option>حلقه دوم</option>
+<option>حلقه سوم</option>
+</select>
+
+<label>رده تربیتی</label>
+<select name="grade">
+<option value="">انتخاب رده</option>
+<option>رده اول</option>
+<option>رده دوم</option>
+<option>رده سوم</option>
+</select>
+
+<p class="note">
+این فرم در نسخه آزمایشی است و اطلاعات واردشده
+در سرور ذخیره نمی‌شوند.
+</p>
+
+<button type="submit">ثبت اطلاعات</button>
+</form>
+</div>
+
+<script>
+document.getElementById("registerForm")
+.addEventListener("submit",function(e){
+e.preventDefault();
+alert("این نسخه آزمایشی است؛ سیستم ثبت‌نام هنوز فعال نشده است.");
+});
+</script>
+</body>
+</html>
